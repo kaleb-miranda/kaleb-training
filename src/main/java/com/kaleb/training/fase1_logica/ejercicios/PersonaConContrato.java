@@ -38,5 +38,8 @@ public class PersonaConContrato {
         set.add(p2);
 
         System.out.println("Tamaño del set: " + set.size());
+        for (Persona p : set) {
+            System.out.println("Nombre: " + p.nombre);
+        }
     }
 }

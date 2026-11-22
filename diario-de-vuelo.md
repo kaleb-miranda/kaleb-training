@@ -276,3 +276,21 @@ Revisado `estudio_con_clave.md` (254 preguntas de la Certificación APX).
 **Commit:** `1c9cee9` — `fix: se agrega ejercicio de agrupar informacion...` (tipo incorrecto: era feat).
 
 **Próximo paso:** Iteración sobre colecciones (`for-each` vs `forEach`), más patrones con `Map`, y profundizar en lambdas (Fase 3). Seguir práctica diaria (LeetCode/Exercism).
+
+---
+
+## Sesión 14 - 16 de noviembre de 2026
+
+**Tema trabajado:** Fase 1 (Java puro) — iteración (`for-each`/`forEach`/`::`) + contrato `equals`/`hashCode`.
+
+**Aprendizaje principal:** Tres formas de iterar (for-each clásico, forEach + lambda, forEach + referencia a método). Contrato equals/hashCode: `hashCode` decide la casilla, `equals` es la sentencia final — las dos deben ir juntas. Sin sobreescribir → `HashSet` trata objetos propios como distintos (size 2); sobreescribiendo ambos → dedup correcto (size 1). Escribió `equals` defensivo completo (this==obj, null check, getClass).
+
+**Dificultad o error más relevante:** (1) Predicción invertida: pensó `size=1` sin sobreescribir (era 2). (2) Pegó su código encima del archivo base → duplicado → error de compilación; lección: usar el archivo dado, no pegar encima. (3) Explicación a medias ("solo el hashCode") — completada: hashCode es necesario pero no suficiente.
+
+**Contexto:** Kaleb comenzó curso Udemy "Java SE 11 Professional Developer" como complemento. Se le advirtió: ver ≠ aprender (regla: por cada video, escribir un programa que lo pruebe).
+
+**Lección clave (escrita por Kaleb):** «Aprendí a usar el forEach de distintas formas y, aunque no me lo dijiste, que el forEach sirve solo para leer la estructura — para lógica compleja (como leer de atrás hacia adelante) se usa un for clásico. Además aprendí a implementar hashCode y equals para demostrar que así se consideran iguales.»
+
+**Commit:** `a320bd2` — `feat: se añaden clases de dos lecciones...` (tipo feat CORRECTO esta vez ✓).
+
+**Próximo paso:** `Comparable`/`Comparator` (ordenar colecciones) y `try/catch/finally` (excepciones) — ambos temas críticos del APX. Seguir práctica diaria.

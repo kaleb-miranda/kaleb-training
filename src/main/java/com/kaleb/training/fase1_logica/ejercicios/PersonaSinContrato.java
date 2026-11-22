@@ -26,6 +26,9 @@ public class PersonaSinContrato {
 
         // 3) Imprime el tamaño
         System.out.println("Tamaño del set: " + set.size());
+        for (Persona p : set) {
+            System.out.println("Nombre: " + p.nombre);
+        }
     }
 }
 
