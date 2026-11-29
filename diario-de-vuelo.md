@@ -294,3 +294,19 @@ Revisado `estudio_con_clave.md` (254 preguntas de la Certificación APX).
 **Commit:** `a320bd2` — `feat: se añaden clases de dos lecciones...` (tipo feat CORRECTO esta vez ✓).
 
 **Próximo paso:** `Comparable`/`Comparator` (ordenar colecciones) y `try/catch/finally` (excepciones) — ambos temas críticos del APX. Seguir práctica diaria.
+
+---
+
+## Sesión 15 - 22 de noviembre de 2026
+
+**Tema trabajado:** Fase 1 (Java puro) — `Comparable` vs `Comparator` (ordenar colecciones).
+
+**Aprendizaje principal:** `Comparable` (compareTo, orden natural, uno por clase) vs `Comparator` (compare, externo, múltiples). `Collections.sort` con orden natural y con comparador. Quirk de inferencia de tipos con `.reversed()` encadenado (solución: variable local con tipo explícito). Descendente por intercambio de argumentos `Integer.compare(b, a)` o `.reversed()`.
+
+**Dificultad o error más relevante:** (1) Error por `import java.util.Collections` faltante (los demás errores eran cascada). (2) Quirk de inferencia con `.reversed()` → inicialmente "le quitó el reversed" (esquivar el requisito, mismo patrón del diagnóstico), luego lo RESOLVIÓ con variable local + intercambio de argumentos. Progreso notable: pasó de tachar requisitos a resolverlos.
+
+**Lección clave (escrita por Kaleb):** «Hoy aprendí a usar Comparable y Comparator para poder ordenar por int y String.»
+
+**Commit:** `1a3ccaf` — `feat: se añade clase de ordenar personas...` (tipo feat correcto ✓).
+
+**Próximo paso:** `try/catch/finally` (excepciones) — tema crítico del APX (orden de ejecución, checked vs unchecked). Seguir práctica diaria.
