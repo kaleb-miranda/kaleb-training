@@ -310,3 +310,19 @@ Revisado `estudio_con_clave.md` (254 preguntas de la Certificación APX).
 **Commit:** `1a3ccaf` — `feat: se añade clase de ordenar personas...` (tipo feat correcto ✓).
 
 **Próximo paso:** `try/catch/finally` (excepciones) — tema crítico del APX (orden de ejecución, checked vs unchecked). Seguir práctica diaria.
+
+---
+
+## Sesión 16 - 29 de noviembre de 2026
+
+**Tema trabajado:** Fase 1 (Java puro) — excepciones (`try/catch/finally`).
+
+**Aprendizaje principal:** Orden de ejecución: `try` → `catch` (si falla) → `finally` SIEMPRE. El `finally` corre incondicionalmente, incluso si el `catch` lanza otra excepción (corre justo antes de que la excepción se propague). Checked (Exception, obligatorio manejar) vs unchecked (RuntimeException, opcional). `throw` (lanzar) vs `throws` (declarar). Única excepción al `finally`: `System.exit()`.
+
+**Dificultad o error más relevante:** Confusión inicial sobre "¿el finally corre si el catch lanza?" — pensó "depende" e introdujo un try-catch anidado innecesario. Aclarado: el finally corre SIEMPRE, sin condiciones.
+
+**Lección clave (escrita por Kaleb):** «Aprendí a ver y manejar las excepciones en Java.»
+
+**Commit:** `744a76d` — `feat: se añade diario de vuelo y clase de try-catch` (tipo feat correcto ✓).
+
+**Próximo paso:** Con esto se cierran los 5 temas más castigados del APX (Strings, colecciones, equals/hashCode, ordenamiento, excepciones). Siguiente: **recursividad** y **algoritmos de búsqueda** (búsqueda binaria). Luego: proyecto Fase 1 (analizador de logs en Java).
